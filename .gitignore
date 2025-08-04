@@ -1,0 +1,15 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio working folder
+.vs/
+
+# User-specific files
+*.user
+*.suo
+
+# Temporary files
+*.log
+*.tmp
+*.bak
